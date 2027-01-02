@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Palindrome Number](./LeetCode/palindrome-number) - *Easy*
+
+## Two Pointers
+- [Remove Duplicates from Sorted Array](./LeetCode/remove-duplicates-from-sorted-array) - *Easy*
